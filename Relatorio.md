@@ -7,7 +7,10 @@ Este relatório tem como objetivo documentar as atividades realizadas ao longo d
  nome da ferramenta utilizada: Gemini
 - data de uso: 08/12/2026
 - versão gratuita ou paga: Gratuita
-- O link para sua conversa. Para isso, use a ferramenta de compartilhar do seu assistente: https://share.gemini.google/On4XyeIGLoAn
+- O link para sua conversa. Para isso, use a ferramenta de compartilhar do seu assistente: 
+https://share.gemini.google/zbQ8Uypn0yAY
+
+- 
 - Comente em seu relatório: como as respostas diferem? na primera vez quando pedi para gemini explicar que são Redes Neurais ele me
   explico do jeito geral, Depois cuando especifiquei e coloque mais informações Gemini melhoro um poquito. Para obter melhores
    resultados tenho que seguir adicionando informações.
